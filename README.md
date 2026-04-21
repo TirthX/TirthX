@@ -18,13 +18,6 @@
 
 ---
 
-## 🚀 Projects
-- 🔥 Portfolio: https://xp-portfolio-tirth.vercel.app/
-- 🛒 Inkedaura (eCommerce - in progress)
-- 🤖 AI Resume Analyzer  
-
----
-
 ## 📈 GitHub Stats
 ![Tirth's GitHub stats](https://github-readme-stats.vercel.app/api?username=TirthX&show_icons=true&theme=radical)
 
@@ -36,8 +29,8 @@
 ---
 
 ## 📫 Connect with me
-- LinkedIn: (add your link)
-- Email: (optional)
+- LinkedIn: https://www.linkedin.com/in/tirth-zalavadiya/
+- Email: workmailfortirth@gmail.com
 
 ---
 
