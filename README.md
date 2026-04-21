@@ -1,37 +1,67 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Building+Cool+Projects;Always+Learning+🚀" />
+  <img src="https://i.pinimg.com/1200x/a7/e0/12/a7e012ddac3800ef9bcd347b2f54e693.jpg" width="100%" />
 </p>
 
-# Hi there 👋, I'm Tirth
+```ts
+const developer = {
+  name: "Tirth Zalavadiya",
+  alias: "TirthX",
+  role: "Full-Stack Developer",
+  location: "Ahmedabad, India 🇮🇳",
+  status: "Building products & open to opportunities 🚀",
 
-🚀 Full-stack developer building real-world products  
-💡 Passionate about startups, AI & scalable systems  
-📍 Ahmedabad, India  
+  stack: {
+    languages: ["JavaScript", "TypeScript", "Python"],
+    
+    frontend: [
+      "React",
+      "Next.js",
+      "Tailwind CSS"
+    ],
 
----
+    backend: [
+      "Django",
+      "Node.js",
+      "REST APIs"
+    ],
 
-## 🛠️ Tech Stack
-- Frontend: React, Tailwind, Next.js  
-- Backend: Django, Python  
-- Database: MySQL  
-- Tools: Git, GitHub, Vercel  
+    databases: [
+      "MySQL",
+      "SQLite"
+    ],
 
----
+    tools: [
+      "Git",
+      "GitHub",
+      "Vercel",
+      "VS Code"
+    ]
+  },
 
-## 📈 GitHub Stats
-![Tirth's GitHub stats](https://github-readme-stats.vercel.app/api?username=TirthX&show_icons=true&theme=radical)
+  currentFocus: [
+    "Building scalable web applications",
+    "Developing AI-powered tools",
+    "Creating startup-ready products"
+  ],
 
----
+  projects: [
+    "Inkedaura (eCommerce Platform)",
+    "AI Resume Analyzer",
+    "Portfolio Website"
+  ],
 
-## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com?user=TirthX&theme=radical)
+  links: {
+    portfolio: "https://xp-portfolio-tirth.vercel.app/",
+    github: "https://github.com/TirthX"
+  },
 
----
+   socials: {
+    linkedIn: "https://www.linkedin.com/in/tirth-zalavadiya/",
+    Email: "workmailfortirth@gmail.com"
+  },
 
-## 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/tirth-zalavadiya/
-- Email: workmailfortirth@gmail.com
+  motto: "Build. Ship. Scale. Repeat."
+} as const;
 
----
 
 ⚡ Fun fact: more commits = more chai ☕
