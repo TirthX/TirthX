@@ -1,16 +1,44 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Building+Cool+Projects;Always+Learning+🚀" />
+</p>
 
-<!--
-**TirthX/TirthX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Tirth
 
-Here are some ideas to get you started:
+🚀 Full-stack developer building real-world products  
+💡 Passionate about startups, AI & scalable systems  
+📍 Ahmedabad, India  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+- Frontend: React, Tailwind, Next.js  
+- Backend: Django, Python  
+- Database: MySQL  
+- Tools: Git, GitHub, Vercel  
+
+---
+
+## 🚀 Projects
+- 🔥 Portfolio: https://xp-portfolio-tirth.vercel.app/
+- 🛒 Inkedaura (eCommerce - in progress)
+- 🤖 AI Resume Analyzer  
+
+---
+
+## 📈 GitHub Stats
+![Tirth's GitHub stats](https://github-readme-stats.vercel.app/api?username=TirthX&show_icons=true&theme=radical)
+
+---
+
+## 🔥 Streak Stats
+![GitHub Streak](https://streak-stats.demolab.com?user=TirthX&theme=radical)
+
+---
+
+## 📫 Connect with me
+- LinkedIn: (add your link)
+- Email: (optional)
+
+---
+
+⚡ Fun fact: more commits = more chai ☕
