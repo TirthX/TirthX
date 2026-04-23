@@ -34,7 +34,6 @@ const developer = {
       "Git",
       "GitHub",
       "Vercel",
-      "VS Code"
     ]
   },
 
@@ -44,11 +43,6 @@ const developer = {
     "Creating startup-ready products"
   ],
 
-  projects: [
-    "Inkedaura (eCommerce Platform)",
-    "AI Resume Analyzer",
-    "Portfolio Website"
-  ],
 
   links: {
     portfolio: "https://xp-portfolio-tirth.vercel.app/",
@@ -60,8 +54,6 @@ const developer = {
     Email: "workmailfortirth@gmail.com"
   },
 
-  motto: "Build. Ship. Scale. Repeat."
+  cycle: "research, implement, execution"
 } as const;
 
-
-⚡ Fun fact: more commits = more chai ☕
