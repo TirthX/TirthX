@@ -31,9 +31,10 @@ const developer = {
     ],
 
     tools: [
-      "Git",
+      "Docker",
       "GitHub",
       "Vercel",
+      "Netlify",
     ]
   },
 
