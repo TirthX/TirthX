@@ -35,8 +35,6 @@ Full-stack developer focused on building scalable web and mobile applications, A
 Portfolio  
 https://xp-portfolio-tirth.vercel.app  
 
-GitHub  
-https://github.com/TirthX  
 
 LinkedIn  
 https://www.linkedin.com/in/tirth-zalavadiya  
